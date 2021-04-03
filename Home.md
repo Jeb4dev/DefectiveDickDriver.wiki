@@ -7,6 +7,7 @@
 ## Questions
 
 What is this?
+> What  is the goal of game
 
 
 Who are we?
