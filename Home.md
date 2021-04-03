@@ -12,7 +12,6 @@ Who are we?
 What is PyWeek?
 
 
-***
 
 ## Keys:
 
