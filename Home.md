@@ -14,11 +14,15 @@ What is PyWeek?
 ***
 
 Keys:
+
 WASD
+
 SPACEBAR -> break
 
 E -> EMS lights toggle
 
 ESC -> pause / menu
+
 M -> mute music
+
 SHIFT + Q -> quit
