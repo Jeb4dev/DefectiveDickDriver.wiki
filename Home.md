@@ -1,5 +1,8 @@
 # Welcome to the pyweek_31 wiki!
 
+## Screenshot
+![screenshot](https://cdn.discordapp.com/attachments/823008934515179530/827699369267429436/unknown.png)
+
 
 ## Questions
 
