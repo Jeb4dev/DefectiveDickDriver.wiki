@@ -1,6 +1,7 @@
 # Welcome to the pyweek_31 wiki!
 
 
+## Questions
 
 What is this?
 
@@ -13,7 +14,7 @@ What is PyWeek?
 
 ***
 
-Keys:
+## Keys:
 
 WASD
 
