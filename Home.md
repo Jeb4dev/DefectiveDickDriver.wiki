@@ -11,11 +11,12 @@ What is this?
 
 
 Who are we?
-4 guys from all over the world creating game for pyweek 31
+> 4 guys from all over the world creating game for pyweek 31
+
 
 
 What is PyWeek?
-[PyWeek](https://pyweek.org/) is twice a year one week online game jam
+> [PyWeek](https://pyweek.org/) is twice a year one week online game jam
 
 
 ## Keys:
