@@ -7,14 +7,15 @@
 ## Questions
 
 What is this?
-> What  is the goal of game
+> The goal of the game is follow the glues
 
 
 Who are we?
+4 guys from all over the world creating game for pyweek 31
 
 
 What is PyWeek?
-
+[PyWeek](https://pyweek.org/) is twice a year one week online game jam
 
 
 ## Keys:
